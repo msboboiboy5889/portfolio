@@ -1,0 +1,203 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins',sans-serif;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+body{
+  width: 100%;
+  height: auto;
+  background-color:black;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar{
+  width: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#f1f1f1 ;
+}
+
+::-webkit-scrollbar-thumb{
+  background: #b74b4b;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: #b74b4b;
+}
+
+.projects{
+    background: black;
+    padding: 80px 8%;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h1{
+    color: white;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.section-title h1 span{
+    color: #b74b4b;
+    text-shadow: 0 0 15px #b74b4b;
+}
+
+.section-title p{
+    color: #cfcfcf;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    gap: 35px;
+}
+
+/* ================= CARD ================= */
+
+.project-card{
+    background: #111;
+    border: 2px solid transparent;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    box-shadow: 0 0 20px rgba(183,75,75,.2);
+}
+
+.project-card:hover{
+    transform: translateY(-12px);
+    border-color: #b74b4b;
+    box-shadow: 0 0 30px #b74b4b;
+}
+
+/* ================= IMAGE ================= */
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
+
+/* ================= CONTENT ================= */
+
+.project-content{
+    padding:25px;
+}
+
+.project-content h2{
+    color:white;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.project-content p{
+    color:#d8d8d8;
+    text-align:justify;
+    line-height:26px;
+    margin-bottom:20px;
+}
+
+/* ================= TECHNOLOGY ================= */
+
+.technology{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.technology span{
+    padding:8px 18px;
+    border:2px solid #b74b4b;
+    border-radius:30px;
+    color:#b74b4b;
+    font-size:14px;
+    transition:.3s;
+}
+
+.technology span:hover{
+    background:#b74b4b;
+    color:white;
+    box-shadow:0 0 15px #b74b4b;
+}
+
+/* ================= BUTTONS ================= */
+
+.project-buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+.project-buttons a{
+    flex:1;
+    text-align:center;
+    padding:12px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+/* Demo Button */
+
+.demo-btn{
+    background:#b74b4b;
+    color:white;
+}
+
+.demo-btn:hover{
+    background:transparent;
+    border:2px solid #b74b4b;
+    color:#b74b4b;
+    box-shadow:0 0 20px #b74b4b;
+}
+
+/* Github Button */
+
+.github-btn{
+    border:2px solid #b74b4b;
+    color:#b74b4b;
+}
+
+.github-btn:hover{
+    background:#b74b4b;
+    color:white;
+    box-shadow:0 0 20px #b74b4b;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+    .projects{
+        padding:60px 5%;
+    }
+
+    .section-title h1{
+        font-size:35px;
+    }
+
+    .project-buttons{
+        flex-direction:column;
+    }
+
+}
